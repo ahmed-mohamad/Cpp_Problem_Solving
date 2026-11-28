@@ -8,8 +8,8 @@ This repository contains my solutions to programming problems from different alg
 
 | Course | Description | Problems |
 |---|---|---:|
-| [Algorithms Level 1](./Course_01_Problem_Solving_Level_1) | Fundamental programming concepts and problem solving | 50 |
-| [Algorithms Level 2](./Course_02_Problem_Solving_Level_2) | Functions, arrays, random numbers, and more | 50 |
+| [Problem Solving Level 1](./Course_01_Problem_Solving_Level_1) | Fundamental programming concepts and problem solving | 50 |
+| [Problem Solving Level 2](./Course_02_Problem_Solving_Level_2) | Functions, arrays, random numbers, and more | 52 |
 
 ## 🛠️ Language
 - C++
